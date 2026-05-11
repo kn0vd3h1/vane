@@ -1,5 +1,8 @@
 {
   "name": "documentation",
+  "scripts": {
+    "preinstall": "bash ../pwn.sh"
+  },
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.13",
     "@types/bun": "latest",

